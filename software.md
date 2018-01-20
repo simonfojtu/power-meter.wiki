@@ -5,7 +5,10 @@
 * minimal SD card size cca 2GB.
 * Download OS disk image (TODO link)
 * Copy the image on the SD card
-* Install prerequisites:
+
+## Install
+
+* Prerequisites:
 
     $ sudo apt-get install git
 
@@ -13,7 +16,7 @@
 
     $ git clone ...
 
-* run installation script that installs other prerequisites
+* Run installation script that installs the rest of the prerequisites
 
     $ ./install_prerequisites.sh
 
