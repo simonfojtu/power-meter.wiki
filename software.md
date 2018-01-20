@@ -20,17 +20,17 @@
 
     $ ./install_prerequisites.sh
 
-### Calibrate the meter
+## Calibrate the meter
 
 by following the [[Calibration guide]]
 
-### Run the power monitoring script on RPi startup
+## Run the power monitoring script on RPi startup
 
 Add the following line to /etc/rc.local before the exit 0 command
 
     /home/pi/power-meter.git/software/run.sh
 
-### Pushing web pages to a ftp server for public display (optional)
+## Pushing web pages to a ftp server for public display (optional)
 
 Setup a cron job to push the web page and images to a remote public web server.
 
