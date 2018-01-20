@@ -36,7 +36,13 @@ The PCB has dual footprints for the analog connectors, so you can populate them 
 
 ## Voltage frontend assembly
 
-Voltage transformer
+Voltage transformer secondary maximum voltage and transformer output power values are required to compute resistor divider values.
+
+## Raspberry Pi accessories
+
+* 5V power source
+* ethernet cable
+* SD card with installed software [[software]]
 
 
 Finished power meter installed in a box
