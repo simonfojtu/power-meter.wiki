@@ -14,7 +14,7 @@
 
 * Clone this repository
 
-    $ git clone ...
+    $ git clone https://github.com/simonfojtu/power-meter.git
 
 * Run installation script that installs the rest of the prerequisites
 
