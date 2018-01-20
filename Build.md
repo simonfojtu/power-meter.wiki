@@ -1,3 +1,4 @@
+
 # How to build the Power meter Raspberry PI hat
 
 ## HAT assembly
@@ -13,6 +14,30 @@ TODO: how to calculate resistor values based on input voltage and max power diss
 ### Burden resistor for current measurement
 
 ![analog frontend for current](./img/frontend_current)
+
+TODO: how to calculate resistor value...
+
+
+### Clamping diodes
+
+These are not required, as the MCP3008 ADC has internal clamping diodes.
+
+### I2C chip select.
+
+Raspberry Pi has 2 chip select lines for its hardware I2C. You can select which one to use by soldering a 0 ohm resistor in the appropriate place (R? for 0, R? gor 1).
+
+### EEPROM
+
+The EEPROM and associated passive components are not populated but required by the RPi HAT design guide [[link to Rpi hat design guide].
+
+### Connectors
+
+The PCB has dual footprints for the analog connectors, so you can populate them with 2.56mm screw terminals or with audio jack connectors (part number?).
+
+## Voltage frontend assembly
+
+Voltage transformer
+
 
 Finished power meter installed in a box
 
