@@ -28,7 +28,7 @@ Raspberry Pi has 2 chip select lines for its hardware I2C. You can select which 
 
 ### EEPROM
 
-The EEPROM and associated passive components are not populated but required by the RPi HAT design guide [[link to Rpi hat design guide].
+The EEPROM and associated passive components are not populated but required by the RPi HAT design guide [[link to Rpi hat design guide|https://github.com/raspberrypi/hats/blob/master/designguide.md].
 
 ### Connectors
 
