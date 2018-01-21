@@ -7,7 +7,14 @@ There are 8 input channels for voltage or current AC or DC measurement. Each cha
 
 ![Analog frontend](./img/analog_frontend_common.png)
 
-### Voltage divider for voltage measurement
+Resistors R4 and R5 set a virtual ground so that we can measure both polarities of the input voltage in AC signals.
+Capacitor C4 can be optionally populated to filter any noise in the virtual ground.
+
+Resistors R16 and R12 form a voltage divider
+
+### Voltage measurement
+
+Voltage can be measured directly or on a voltage divider to reduce the input voltage to the ADC.
 
 ![analog frontend for voltage](./img/frontend_voltage)
 
