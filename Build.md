@@ -3,6 +3,10 @@
 
 ## HAT assembly
 
+There are 8 input channels for voltage or current AC or DC measurement. Each channel can be populated with resistors to measure either voltage or current (i.e. voltage over a burden resistor). To measure a 3 phase electrical energy we need 3 voltage channels and 3 current channels.
+
+![Analog frontend](./img/analog_frontend_common.png)
+
 ### Voltage divider for voltage measurement
 
 ![analog frontend for voltage](./img/frontend_voltage)
