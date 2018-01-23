@@ -56,7 +56,7 @@ Voltage transformer secondary maximum voltage and transformer output power value
 
 * 5V power source
 * ethernet cable
-* SD card with installed software [[software]]
+* SD card with installed [[software]]
 
 
 Finished power meter installed in a box
