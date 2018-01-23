@@ -31,15 +31,18 @@ TODO: how to calculate resistor value...
 
 ### Clamping diodes
 
-These are not required, as the MCP3008 ADC has internal clamping diodes.
+These are not required, as the MCP3008 ADC has internal clamping diodes on its input pins.
 
-### I2C chip select.
+### SPI chip select.
 
-Raspberry Pi has 2 chip select lines for its hardware I2C. You can select which one to use by soldering a 0 ohm resistor in the appropriate place (R? for 0, R? gor 1).
+The Raspberry Pi is equipped with one SPI bus that has 2 chip selects.
+You can select which one to use by soldering a 0 ohm resistor in the appropriate place (R? for 0, R? gor 1).
+
+The SPI master driver is disabled by default on Raspbian. To enable it, use `raspi-config`, or ensure the line `dtparam=spi=on` isn't commented out in `/boot/config.txt`, and reboot. If the SPI driver was loaded, you should see the device `/dev/spidev0.0`. For more info see the [Raspberry Pi documentation](https://www.raspberrypi.org/documentation/hardware/raspberrypi/spi/README.md)
 
 ### EEPROM
 
-The EEPROM and associated passive components are not populated but required by the [RPi hat design guide](https://github.com/raspberrypi/hats/blob/master/designguide.md).
+The EEPROM and associated passive components are not populated, since the EEPROM is not yet used, but are required by the [RPi hat design guide](https://github.com/raspberrypi/hats/blob/master/designguide.md).
 
 ### Connectors
 
