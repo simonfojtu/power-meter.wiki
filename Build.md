@@ -1,5 +1,5 @@
 
-# How to build the Power meter Raspberry PI hat
+# How to build the Power meter Raspberry PI HAT
 
 ## HAT assembly
 
