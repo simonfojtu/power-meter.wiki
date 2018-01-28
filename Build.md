@@ -14,20 +14,12 @@ Resistors R16 and R12 form a voltage divider.
 
 ### Voltage measurement
 
-Voltage can be measured directly or on a voltage divider to reduce the input voltage to the ADC.
-
-![analog frontend for voltage](./img/frontend_voltage)
-
-Resistor values depend on input voltage range. ADC input voltage range is 0-3.3V. Input voltage is biased at 0.5 VCC (3.3V/2).
-
-TODO: how to calculate resistor values based on input voltage and max power dissipation.
+Voltage can be measured directly (R12 left unpopulated, R16 0ohm resistor) or reduced with a voltage divider to reduce the input voltage to the ADC.
+Resistor values depend on input peak-to-peak voltage. ADC input voltage range is 0-3.3V.
 
 ### Burden resistor for current measurement
 
-![analog frontend for current](./img/frontend_current)
-
-TODO: how to calculate resistor value...
-
+Current transformer induces a secondary current proportional to the primary current. The secondary current can be measured as a voltage over a precision resistor R12 (R16 populated with a 0ohm resistor).
 
 ### Clamping diodes
 
