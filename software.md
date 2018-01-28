@@ -38,5 +38,6 @@ e.g. every 5 minutes
 
     */5 * * * * for f in path/to/www/*; do curl -T $f ftp://remote.server/subdirectory/ --user username:password > /dev/null; done
 
+## Example of 1 day worth of measured real power on 3 phases
 
 ![Example of 1 day worth of 3 phase measured real power](./img/graph_1day.png)
